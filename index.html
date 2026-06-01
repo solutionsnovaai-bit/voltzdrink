@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VOLTZ — High Voltage. Zero Limites.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="voltz.css">
+</head>
+<body>
+
+<div class="grain"></div>
+<div class="vignette"></div>
+
+<!-- ===================== CURTAIN LOADER ===================== -->
+<div id="curtain">
+  <div class="curtain__panel curtain__panel--top"></div>
+  <div class="curtain__panel curtain__panel--bot"></div>
+  <div class="curtain__word">
+    <span>V</span><span>O</span><span>L</span><span>T</span><span class="bolt">Z</span>
+  </div>
+  <div class="curtain__bar"><i></i></div>
+  <div class="curtain__pct">0%</div>
+</div>
+
+<!-- ===================== NAV ===================== -->
+<nav class="nav">
+  <div class="nav__logo">VOLT<b>Z</b></div>
+  <div class="nav__links">
+    <a href="#produto">Produto</a>
+    <a href="#sabores">Sabores</a>
+    <a href="#energia">Energia</a>
+    <a href="#cta" class="nav__cta">Onde Comprar</a>
+  </div>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<header class="hero" id="top">
+  <div class="hero__bg">
+    <img class="hero__bgimg" src="assets/voltz_hero_wide.png" alt="Lata VOLTZ Purple sob raios">
+    <div class="hero__scrim"></div>
+  </div>
+
+  <div class="hero__content">
+    <div class="hero__slogan kicker">HIGH VOLTAGE&nbsp;&nbsp;•&nbsp;&nbsp;ZERO LIMITES</div>
+    <h1 class="hero__title">
+      <span class="hero__ln" data-split>DESPERTE O</span>
+      <span class="hero__ln purple" data-split>IMPACTO</span>
+    </h1>
+    <p class="hero__sub">300&nbsp;mg de cafeína · zero açúcar · energia limpa e explosiva pra quando o limite for só uma sugestão.</p>
+    <div class="hero__cta-wrap">
+      <button class="btn btn-magnetic">EXPERIMENTE AGORA <span class="arw">→</span></button>
+    </div>
+  </div>
+
+  <div class="scroll-hint">ROLE<i></i></div>
+</header>
+
+<!-- ===================== PRODUTO — SCROLL-SCRUBBED FRAME SEQUENCE ===================== -->
+<section class="product" id="produto" style="height:300vh">
+  <div class="product__sticky">
+    <div class="product__glow"></div>
+    <canvas class="product__canvas" aria-hidden="true"></canvas>
+
+    <div class="product__eyebrow">
+      <div class="kicker" style="margin-bottom:10px">ENGENHARIA DE ALTA TENSÃO</div>
+      <h2>GIRA. <span class="purple">CARREGA.</span> EXPLODE.</h2>
+    </div>
+
+    <div class="product__label attr attr--caf">
+      <div class="attr__num">300<span style="font-size:.42em">mg</span></div>
+      <div class="attr__lbl">Cafeína</div>
+      <div class="attr__txt">Foco afiado e energia sustentada. A dose certa pra acelerar sem travar.</div>
+    </div>
+
+    <div class="product__label product__label--r attr attr--sugar">
+      <div class="attr__num">0<span style="font-size:.42em">g</span></div>
+      <div class="attr__lbl">Açúcar</div>
+      <div class="attr__txt">Toda a voltagem, nenhuma queda. Adoçado sem açúcar, leve no corpo.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SABORES — PINNED HORIZONTAL ===================== -->
+<section class="flavors" id="sabores" style="height:320vh">
+  <div class="flavors__sticky">
+    <div class="flavors__track">
+
+      <article class="flavor" data-amb="#9D00FF" style="--fl:rgba(157,0,255,.40)">
+        <div class="flavor__amb"></div>
+        <div class="flavor__big">PURPLE</div>
+        <div class="flavor__inner">
+          <div class="flavor__media"><img src="assets/voltz_can.png" alt="VOLTZ Purple"></div>
+          <div class="flavor__copy">
+            <div class="flavor__no">01</div>
+            <h3 class="flavor__name">Uva<br>Elétrica</h3>
+            <p class="flavor__desc">O original. Uva selvagem com um choque cítrico no final. O sabor que deu nome à lenda.</p>
+            <div class="flavor__tags"><span>300mg Cafeína</span><span>0 Açúcar</span><span>B-Vitaminas</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor" data-amb="#5B1AD4" style="--fl:rgba(91,26,212,.42)">
+        <div class="flavor__amb"></div>
+        <div class="flavor__big">VIOLET</div>
+        <div class="flavor__inner">
+          <div class="flavor__media"><img src="assets/voltz_can.png" alt="VOLTZ Violet"></div>
+          <div class="flavor__copy">
+            <div class="flavor__no">02</div>
+            <h3 class="flavor__name">Açaí<br>Noturno</h3>
+            <p class="flavor__desc">Açaí e frutas negras numa carga densa e profunda. A energia da madrugada que não dorme.</p>
+            <div class="flavor__tags"><span>300mg Cafeína</span><span>0 Açúcar</span><span>Antioxidantes</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="flavor" data-amb="#C81FB4" style="--fl:rgba(200,31,180,.42)">
+        <div class="flavor__amb"></div>
+        <div class="flavor__big">MAGENTA</div>
+        <div class="flavor__inner">
+          <div class="flavor__media"><img src="assets/voltz_can.png" alt="VOLTZ Magenta"></div>
+          <div class="flavor__copy">
+            <div class="flavor__no">03</div>
+            <h3 class="flavor__name">Frutas<br>Vermelhas</h3>
+            <p class="flavor__desc">Morango, framboesa e amora com voltagem no talo. Doce na medida, elétrico no fim.</p>
+            <div class="flavor__tags"><span>300mg Cafeína</span><span>0 Açúcar</span><span>Eletrólitos</span></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+    <div class="flavors__progress">
+      <i><b></b></i><i><b></b></i><i><b></b></i>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MARQUEE ===================== -->
+<section class="marquee">
+  <div class="marquee__row" data-dir="l">
+    <span>HIGH VOLTAGE <span class="marquee__dot"></span></span>
+    <span class="ghost">HIGH VOLTAGE <span class="marquee__dot"></span></span>
+    <span>HIGH <em>VOLTAGE</em> <span class="marquee__dot"></span></span>
+    <span class="ghost">HIGH VOLTAGE <span class="marquee__dot"></span></span>
+    <span>HIGH VOLTAGE <span class="marquee__dot"></span></span>
+    <span class="ghost">HIGH VOLTAGE <span class="marquee__dot"></span></span>
+    <span>HIGH <em>VOLTAGE</em> <span class="marquee__dot"></span></span>
+    <span class="ghost">HIGH VOLTAGE <span class="marquee__dot"></span></span>
+  </div>
+</section>
+
+<!-- ===================== STATS / ENERGIA ===================== -->
+<section class="stats" id="energia">
+  <div class="stats__grid">
+    <div class="stat reveal">
+      <div class="stat__n"><em data-count="300">0</em>mg</div>
+      <div class="stat__l">Cafeína por lata</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat__n"><em data-count="0">0</em>g</div>
+      <div class="stat__l">Açúcar adicionado</div>
+    </div>
+    <div class="stat reveal">
+      <div class="stat__n"><em data-count="16">0</em>fl oz</div>
+      <div class="stat__l">473 ml de pura voltagem</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="cta" id="cta">
+  <div class="cta__rays"></div>
+  <div class="cta__glow"></div>
+  <div class="cta__inner">
+    <div class="kicker" style="margin-bottom:22px">HIGH VOLTAGE • ZERO LIMITES</div>
+    <h2 class="cta__title">
+      <span class="ln"><span data-split>HORA DE</span></span>
+      <span class="ln"><span class="purple" data-split>EXPLODIR</span></span>
+    </h2>
+    <p class="cta__sub">A faísca é sua. Encontre VOLTZ no ponto mais perto e descubra do que você é capaz com a voltagem certa correndo nas veias.</p>
+    <button class="btn btn__lg btn-magnetic">QUERO EXPERIMENTAR <span class="arw">→</span></button>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer__top">
+    <div class="footer__logo">VOLT<em>Z</em></div>
+    <div class="footer__cols">
+      <div>
+        <h4>Produto</h4>
+        <a href="#sabores">Sabores</a>
+        <a href="#energia">Energia</a>
+        <a href="#produto">A Lata</a>
+      </div>
+      <div>
+        <h4>Marca</h4>
+        <a href="#top">Manifesto</a>
+        <a href="#cta">Onde Comprar</a>
+        <a href="#top">Atletas</a>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <a href="#top">Instagram</a>
+        <a href="#top">TikTok</a>
+        <a href="#top">YouTube</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <span>© 2026 VOLTZ Energy. Consuma com moderação.</span>
+    <span>High Voltage • Zero Limites</span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="voltz.js"></script>
+</body>
+</html>
